@@ -1,0 +1,265 @@
+/* ===== Webサイト全体のスタイル ===== */
+/* html */
+html {
+  height: 100%;
+}
+
+/* body */
+body {
+  font-family: sans-serif;
+  height: 100%;
+  margin: 0;
+}
+
+/* h1見出し */
+h1 {
+  color: #f1f1f2;/* フォントの色 */
+  font-size: 90px;/* フォントの大きさ */
+  font-family: Times New Roman;/* フォントの種類 */
+  text-align: center;/* 文字・画像を中央にそろえる */
+  height: 320px;/* 高さ */
+  padding-top: 40px;/* 上がわの余白 */
+  background-position: center;/* 背景の位置 */
+  background-repeat: no-repeat;/* 背景のくり返しをやめる */
+  background-size: cover;
+}
+
+/* ===== ヘッダーのスタイル ===== */
+/* ヘッダーの箱 */
+header {
+  background-image: url(oshare.jpg);/* 背景画像 */
+  height: 450px;/* 高さ */
+  padding-top: 150px;/* 上がわの余白 */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: cover;
+}
+
+
+/* ナビゲーションの箱 */
+nav {
+  background-image: url(osrwood.jpg);
+  background-repeat: no-repeat;/* 背景のくり返しをやめる */
+  background-size: cover;
+  background-position: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+/* リスト全体 */
+nav ul {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  text-align: center;
+}
+
+/* １つ１つのリスト */
+nav li {
+  display: inline-block;
+  margin-right: 40px;
+}
+
+/* リンク */
+nav a {
+  color: #011a27;
+  text-decoration: none;
+  font-size: 23px;
+}
+
+/* リンクにふれた時 */
+nav a:hover {
+  color: #f1f1f2;
+}
+
+
+/* ===== お店紹介のスタイル ===== */
+/* セクション */
+.shop {
+  background-color: #4b7447;/* 背景の色 */
+  color: #f1f1f2;
+  padding: 20px;
+  height: 500px;
+  padding-left: 50px;
+  padding-right: 100px;
+}
+
+/* h2見出し */
+.title {
+  font-size: 27px;
+  border-left-style: solid;
+  border-left-width: 10px;
+  padding-left: 15px;
+  margin-bottom: 30px;
+  border-color: #f9ba32;
+}
+
+.shop h2 {
+color: #f1f1f2;
+}
+
+/* 段落 */
+.shop p {
+  font-size: 20px;
+  border-radius: 30px;
+  height: 150px;
+}
+
+/* 画像 */
+.shop img {
+  float: right;/* 画像や箱の回り込み */
+}
+
+/* ===== パン紹介のスタイル ===== */
+/* セクション */
+.photo {
+  padding: 30px;
+  background-color: #217ca3;
+  height:600px;
+}
+
+/* h2見出し */
+.photo h2 {
+  color: #f1f1f2;
+  border-color: #f9ba32;
+}
+
+/* h3見出し */
+.photo h3 {
+  color: #663300;
+}
+
+/* 段落 */
+.photo p {
+  color: #f1f1f2;
+  clear: left;/* 画像や箱の回り込みをやめる */
+  font-size: 20px;
+}
+
+.eveen {
+  float: right;
+}
+
+.mm {
+  float: right;
+}
+
+/* ===== 値段表のスタイル ===== */
+/* セクション */
+.price {
+  padding: 30px;
+  background-color: #f1f1f2;
+}
+
+/* h2見出し */
+.price h2 {
+  color: #011a27;
+  border-color: #ffcc11;
+}
+
+/* 表 */
+.price table {
+  background-color: #ffffdd;
+  border-collapse: collapse;/* 表の隙間（すきま） */
+  width: 50%;
+}
+
+.price img {
+  float: right;
+}
+
+/* 表のセル */
+.price td {
+  border: 1px solid #011a27;
+  padding: 10px;
+}
+
+/* 表の見出しセル */
+.price th {
+  border: 1px solid #011a27;
+  padding: 10px;
+  background-color: #4b7447;
+  text-align: left;
+  color: #f1f1f2;
+}
+
+/* 表の見出しセル（季節） */
+.season th {
+  background-color: #ce5a57;
+  color: #f1f1f2;
+}
+
+.three th {
+  background-color: #217ac3;
+  color: #f1f1f2;
+}
+
+.price p {
+font-size: 20px;
+}
+
+.library {
+  background-color: #f1f1f2;
+  height: 450px;
+  padding: 20px; 
+}
+
+.li {
+  font-size: 20px;
+}
+
+.library img {
+  float: left;
+  padding-right: 20px;
+}
+
+.pp {
+  text-align: 10px;
+}
+
+/* ===== アクセス情報のスタイル ===== */
+/* セクション */
+.access {
+  padding: 30px;
+  background-color: #ce5a57;
+  height: 600px;
+  color: #f1f1f2;
+}
+
+/* h3見出し */
+.access h3 {
+  font-size: 50px;
+  font-family: Times New Roman;
+  margin-top: 0px;
+}
+
+/* リスト */
+.uuu {
+  list-style-type: none;/* リストのマーカー */
+  padding-left: 0px;
+}
+
+/* 箱 */
+.moji div {
+  float: left;
+  width: 40%;
+  height: 50px
+  margin-top: 0px;
+}
+
+.mmap {
+  float: right;
+  width: 50%
+}
+
+.aaa {
+  padding-left: 23px;
+}
+
+/* フッター */
+footer {
+  text-align: center;
+  background-image: url(osrwood.jpg);
+  color: #f1f1f2;
+  height: 50px;
+}
